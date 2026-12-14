@@ -1,0 +1,127 @@
+{
+  "info": {
+    "name": "CampusLostFound REST API",
+    "_postman_id": "a7f2b9d0-1122-4455-99aa-campuslostfound",
+    "description": "Postman collection covering Auth, GET, POST, PUT, PATCH, and DELETE endpoints for CampusLostFound (Assignment 4).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"student@campus.edu\",\n  \"password\": \"Campus@123\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/auth/login",
+          "host": ["{{baseUrl}}"],
+          "path": ["auth", "login"]
+        }
+      },
+      "response": [
+        {
+          "name": "200 OK",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"success\": true,\n  \"message\": \"Login successful\",\n  \"data\": {\n    \"userId\": \"usr_demo_001\",\n    \"name\": \"Alex Morgan\",\n    \"email\": \"student@campus.edu\",\n    \"token\": \"jwt_demo_usr_demo_001\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "2. Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Jamie Lee\",\n  \"email\": \"jamie@campus.edu\",\n  \"password\": \"Campus@456\",\n  \"studentId\": \"CS-2026-220\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/auth/register",
+          "host": ["{{baseUrl}}"],
+          "path": ["auth", "register"]
+        }
+      }
+    },
+    {
+      "name": "3. Items - Get All / Filter",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/items?type=FOUND&category=Electronics",
+          "host": ["{{baseUrl}}"],
+          "path": ["items"],
+          "query": [
+            { "key": "type", "value": "FOUND" },
+            { "key": "category", "value": "Electronics" }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 OK",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"success\": true,\n  \"message\": \"Items retrieved\",\n  \"data\": [\n    {\n      \"itemId\": \"itm_remote_201\",\n      \"title\": \"Wireless Logitech Mouse\",\n      \"category\": \"Electronics\",\n      \"itemType\": \"FOUND\",\n      \"location\": \"Main Library - 1st Floor Print Zone\",\n      \"status\": \"OPEN\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "4. Items - Create Report (POST)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"itemId\": \"itm_postman_01\",\n  \"title\": \"Casio Scientific Calculator\",\n  \"description\": \"Silver fx-991EX left on desk 12\",\n  \"category\": \"Electronics\",\n  \"itemType\": \"LOST\",\n  \"location\": \"Physics Lecture Hall B\",\n  \"date\": \"2026-12-14\",\n  \"status\": \"OPEN\",\n  \"userId\": \"usr_demo_001\",\n  \"reporterName\": \"Alex Morgan\",\n  \"reporterEmail\": \"student@campus.edu\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/items",
+          "host": ["{{baseUrl}}"],
+          "path": ["items"]
+        }
+      }
+    },
+    {
+      "name": "5. Items - Update Report (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Casio fx-991EX Scientific Calculator\",\n  \"location\": \"Physics Lecture Hall B - Front Row\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/items/{{itemId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["items", "{{itemId}}"]
+        }
+      }
+    },
+    {
+      "name": "6. Items - Mark Recovered (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "url": {
+          "raw": "{{baseUrl}}/items/{{itemId}}/recover",
+          "host": ["{{baseUrl}}"],
+          "path": ["items", "{{itemId}}", "recover"]
+        }
+      }
+    },
+    {
+      "name": "7. Items - Delete Report (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/items/{{itemId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["items", "{{itemId}}"]
+        }
+      }
+    }
+  ]
+}

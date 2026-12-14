@@ -1,0 +1,6 @@
+{
+  "name": "CampusLostFound",
+  "description": "University Lost and Found Management System built in Java and XML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

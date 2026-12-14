@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_pop_view"
+        android:title="@string/menu_view" />
+
+    <item
+        android:id="@+id/action_pop_edit"
+        android:title="@string/menu_edit" />
+
+    <item
+        android:id="@+id/action_pop_share"
+        android:title="@string/menu_share" />
+
+    <item
+        android:id="@+id/action_pop_delete"
+        android:title="@string/menu_delete" />
+</menu>

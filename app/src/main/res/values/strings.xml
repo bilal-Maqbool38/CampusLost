@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusLostFound</string>
+    <string name="app_tagline">Reuniting students with lost campus belongings</string>
+    <string name="university_badge">University Campus Portal</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Checking campus session…</string>
+    <string name="cd_app_logo">CampusLostFound emblem</string>
+    <string name="cd_campus_hero">University campus quad illustration</string>
+
+    <!-- Auth Common -->
+    <string name="email_label">University Email</string>
+    <string name="email_hint">student@campus.edu</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="student_id_label">Student ID (Optional)</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_name">Please enter your full name.</string>
+    <string name="error_empty_email">Please enter your email address.</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_empty_password">Please enter your password.</string>
+    <string name="error_short_password">Password must be at least 6 characters.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_invalid_credentials">Invalid email or password. Try again.</string>
+    <string name="error_email_exists">An account with this email already exists.</string>
+    <string name="error_email_not_found">No registered account found for that email.</string>
+    <string name="error_empty_code">Please enter the 6-digit verification code.</string>
+    <string name="error_invalid_code">Verification code does not match.</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to report or recover campus items</string>
+    <string name="login_button">Sign In</string>
+    <string name="forgot_password_link">Forgot Password?</string>
+    <string name="no_account_prompt">New on campus?</string>
+    <string name="register_link">Create Account</string>
+    <string name="demo_account_button">Use Demo Student Account</string>
+    <string name="demo_account_hint">Demo: student@campus.edu / Campus@123</string>
+    <string name="login_success">Signed in successfully</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Student Account</string>
+    <string name="register_subtitle">Join CampusLostFound with your campus email</string>
+    <string name="register_button">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="back_to_login">Sign In</string>
+    <string name="register_success">Account created! Welcome to CampusLostFound.</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_title">Recover Password</string>
+    <string name="forgot_subtitle">Enter your registered email to receive a recovery verification code.</string>
+    <string name="send_recovery_button">Send Recovery Code</string>
+    <string name="recovery_dialog_title">Recovery Code Issued</string>
+    <string name="recovery_dialog_message">Your temporary recovery code for %1$s is:\n\n%2$s\n\nContinue to reset your password.</string>
+    <string name="continue_reset_button">Reset Password Now</string>
+
+    <!-- Reset Password -->
+    <string name="reset_title">Set New Password</string>
+    <string name="reset_subtitle">Create a strong new password for %1$s</string>
+    <string name="verification_code_label">Verification Code</string>
+    <string name="new_password_label">New Password</string>
+    <string name="update_password_button">Update Password</string>
+    <string name="reset_success">Password updated successfully. Please sign in.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Campus Dashboard</string>
+    <string name="welcome_greeting">Hello, %1$s</string>
+    <string name="dashboard_banner_subtitle">Track lost belongings, submit found items, and keep campus connected.</string>
+    <string name="stats_section_title">Campus Overview</string>
+    <string name="stat_lost_items">Lost Items</string>
+    <string name="stat_found_items">Found Items</string>
+    <string name="stat_my_reports">My Reports</string>
+    <string name="stat_recovered">Recovered</string>
+
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="action_lost_items">Browse Lost</string>
+    <string name="action_found_items">Browse Found</string>
+    <string name="action_report_lost">Report Lost</string>
+    <string name="action_report_found">Report Found</string>
+    <string name="action_my_reports">My Reports</string>
+    <string name="action_profile">My Profile</string>
+
+    <string name="recent_items_title">Recent Campus Activity</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Student Profile</string>
+    <string name="profile_verified_badge">Verified Campus Member</string>
+    <string name="profile_info_section">Account Details</string>
+    <string name="profile_member_since">Member Since</string>
+    <string name="profile_student_id_default">CAMPUS-2026</string>
+    <string name="profile_settings_section">Account Actions</string>
+    <string name="profile_change_password">Change Password</string>
+    <string name="profile_theme_status">Theme: System Default</string>
+    <string name="profile_logout">Sign Out</string>
+    <string name="logout_confirm_title">Sign Out?</string>
+    <string name="logout_confirm_message">You will need to sign in again to submit or manage reports.</string>
+    <string name="cancel">Cancel</string>
+    <string name="cd_profile_avatar">Student profile avatar</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Phase 3: Browse, Search, Detail & Report -->
+    <string name="title_all_items">All Campus Items</string>
+    <string name="title_lost_items">Lost Items</string>
+    <string name="title_found_items">Found Items</string>
+    <string name="title_my_reports">My Reports</string>
+    <string name="search_items_hint">Search by item, location, or keyword…</string>
+    <string name="empty_items_title">No matching items</string>
+    <string name="empty_items_subtitle">Try clearing your search or switching category filters.</string>
+    <string name="cd_item_image">Campus item photo or category icon</string>
+    <string name="cd_item_options">Item options menu</string>
+    <string name="status_lost">LOST</string>
+    <string name="status_found">FOUND</string>
+    <string name="status_recovered">RECOVERED</string>
+
+    <string name="item_detail_title">Item Details</string>
+    <string name="detail_reported_by">Reported by %1$s</string>
+    <string name="detail_description_heading">Description</string>
+    <string name="detail_contact_reporter">Submit Recovery / Claim Request</string>
+    <string name="detail_mark_recovered">Mark as Recovered</string>
+    <string name="detail_share_item">Share Item</string>
+    <string name="detail_edit_item">Edit Report</string>
+    <string name="detail_delete_item">Delete Report</string>
+    <string name="recovery_request_title">Submit Recovery Request</string>
+    <string name="recovery_message_hint">Describe identifying details or how to reach you…</string>
+    <string name="recovery_submit_button">Send Request</string>
+    <string name="recovery_sent_success">Recovery request sent to %1$s.</string>
+    <string name="recovery_empty_error">Please enter a message with identifying details.</string>
+    <string name="item_marked_recovered">Item marked as recovered!</string>
+    <string name="delete_confirm_title">Delete Report?</string>
+    <string name="delete_confirm_message">Are you sure you want to remove \"%1$s\"?</string>
+    <string name="item_deleted_message">Report deleted.</string>
+
+    <string name="report_lost_title">Report Lost Item</string>
+    <string name="report_found_title">Report Found Item</string>
+    <string name="edit_report_title">Edit Item Report</string>
+    <string name="report_type_label">Report Type</string>
+    <string name="item_title_label">Item Name</string>
+    <string name="item_category_label">Category</string>
+    <string name="item_location_label">Campus Location</string>
+    <string name="item_date_label">Date (YYYY-MM-DD)</string>
+    <string name="item_description_label">Description</string>
+    <string name="item_photo_pick">Attach Photo from Gallery</string>
+    <string name="item_photo_attached">Photo attached</string>
+    <string name="save_report_button">Submit Report</string>
+    <string name="update_report_button">Save Changes</string>
+    <string name="error_item_title">Please enter the item name.</string>
+    <string name="error_item_location">Please enter the campus location.</string>
+    <string name="error_item_description">Please provide a short description.</string>
+    <string name="report_saved_success">Report saved to CampusLostFound!</string>
+    <string name="report_updated_success">Report updated!</string>
+
+    <!-- Phase 4: Menus, Tabs & Navigation Drawer -->
+    <string name="menu_home">Home</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_about">About</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="menu_view_details">View details</string>
+    <string name="menu_edit_item">Edit item</string>
+    <string name="menu_delete_item">Delete item</string>
+    <string name="menu_mark_recovered">Mark as recovered</string>
+    <string name="menu_view">View</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_delete">Delete</string>
+
+    <string name="tab_all_items">All Items</string>
+    <string name="tab_lost_items">Lost Items</string>
+    <string name="tab_found_items">Found Items</string>
+    <string name="tab_my_reports">My Reports</string>
+    <string name="browse_tabs_title">Browse Campus Items</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_lost_items">Lost Items</string>
+    <string name="nav_found_items">Found Items</string>
+    <string name="nav_report_lost">Report Lost Item</string>
+    <string name="nav_report_found">Report Found Item</string>
+    <string name="nav_my_reports">My Reports</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_maps">Maps</string>
+    <string name="nav_web_browser">Web Browser</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_open_drawer">Open navigation drawer</string>
+    <string name="nav_close_drawer">Close navigation drawer</string>
+
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_browse">Browse</string>
+    <string name="bottom_nav_report">Report</string>
+    <string name="bottom_nav_profile">Profile</string>
+
+    <string name="refreshed_notice">Campus items refreshed</string>
+    <string name="owner_only_action">You can only modify or delete reports you created.</string>
+    <string name="about_title">About CampusLostFound</string>
+    <string name="about_message">CampusLostFound v1.0\n\nA University Lost and Found Management System built in Java and XML.\n\nFeatures campus authentication, categorized Lost &amp; Found feeds, search &amp; status filters, offline SQLite + WorkManager sync, Retrofit REST APIs, Google Maps pins, WebView portal, push notifications, and on-device ML Kit OCR.</string>
+    <string name="ok">OK</string>
+
+    <!-- Phase 5: SharedPreferences & Theme -->
+    <string name="theme_preference_label">App Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="choose_theme_title">Select App Theme</string>
+    <string name="theme_saved_notice">Theme preference saved</string>
+
+    <!-- Phase 7: Offline & Sync -->
+    <string name="sync_status_online">Online • All records synced</string>
+    <string name="sync_status_pending">Offline queue: %1$d pending change(s)</string>
+    <string name="sync_status_offline">Offline Mode • Saving locally to SQLite</string>
+    <string name="sync_last_time">Last sync: %1$s</string>
+    <string name="sync_now_button">Sync Now</string>
+    <string name="sync_success_toast">Synchronized %1$d pending item(s).</string>
+    <string name="sync_offline_queued">No internet connection. Changes queued locally for auto-sync.</string>
+
+    <!-- Phase 8: REST API -->
+    <string name="api_config_title">REST API Configuration</string>
+    <string name="api_base_url_label">API Base URL</string>
+    <string name="api_demo_mode_label">Use Built-in Demo Mock API</string>
+    <string name="api_save_config">Save API Settings</string>
+    <string name="api_config_saved">API configuration updated</string>
+    <string name="api_sync_failed">Remote server unreachable; changes kept safely in SQLite.</string>
+
+    <!-- Phase 9: WebView / Mini Browser -->
+    <string name="web_browser_title">Campus Web Portal</string>
+    <string name="web_url_hint">Enter website URL (e.g., https://www.wikipedia.org)</string>
+    <string name="web_go_button">Go</string>
+    <string name="web_chip_campus_home">Saved Home</string>
+    <string name="web_chip_campus_guide">Offline Campus Guide</string>
+    <string name="web_chip_wikipedia">Wikipedia</string>
+    <string name="web_chip_android_docs">Android Docs</string>
+    <string name="web_cd_back">Browser back</string>
+    <string name="web_cd_forward">Browser forward</string>
+    <string name="web_cd_refresh">Reload page</string>
+    <string name="web_cd_home">Go to saved homepage</string>
+    <string name="web_cd_set_home">Save as homepage</string>
+    <string name="web_cd_open_external">Open in external browser</string>
+    <string name="web_error_title">Unable to Load Page</string>
+    <string name="web_error_message">Check your internet connection or website address and try again.</string>
+    <string name="web_retry_button">Retry</string>
+    <string name="web_offline_guide_button">View Offline Campus Guide</string>
+    <string name="web_invalid_url">Please enter a valid http:// or https:// web address.</string>
+    <string name="web_ssl_blocked">Blocked insecure connection: SSL certificate could not be verified.</string>
+    <string name="web_home_saved">Homepage updated to %1$s</string>
+    <string name="web_no_external_browser">No external browser app available to open this link.</string>
+    <string name="web_offline_guide_title">Campus Lost &amp; Found Guide</string>
+
+    <!-- Phase 10: Google Maps -->
+    <string name="maps_title">Campus Item Map</string>
+    <string name="maps_pick_title">Pick Approximate Location</string>
+    <string name="maps_filter_all">All Pins</string>
+    <string name="maps_filter_lost">Lost Only</string>
+    <string name="maps_filter_found">Found Only</string>
+    <string name="maps_cd_my_location">Center on my location</string>
+    <string name="maps_api_key_notice">Demo Map Mode: Add MAPS_API_KEY in AI Studio Secrets for Google Map tiles. Campus pins &amp; Google Maps directions still work.</string>
+    <string name="maps_pick_hint">Tap anywhere on the map or choose a campus landmark below.</string>
+    <string name="maps_confirm_location">Confirm Location</string>
+    <string name="maps_view_details">View Details</string>
+    <string name="maps_directions">Directions</string>
+    <string name="maps_view_on_map">View on Campus Map</string>
+    <string name="maps_pick_on_map">Pick on Map</string>
+    <string name="maps_selected_coords">Coordinates: %1$s</string>
+    <string name="maps_permission_denied">Location permission denied. Showing campus map and landmark pins.</string>
+    <string name="maps_location_unavailable">Unable to fetch GPS location right now; centered on campus.</string>
+    <string name="maps_my_location_updated">Centered on your current location.</string>
+    <string name="maps_landmark_label">Quick Campus Landmarks:</string>
+
+    <!-- Phase 11: Notifications -->
+    <string name="notifications_title">Campus Notifications</string>
+    <string name="notif_channel_items_name">New Lost &amp; Found Reports</string>
+    <string name="notif_channel_items_desc">Alerts when students report new lost or found campus belongings.</string>
+    <string name="notif_channel_recovery_name">Recovery &amp; Claim Requests</string>
+    <string name="notif_channel_recovery_desc">Alerts for item recovery requests and recovered status updates.</string>
+    <string name="notif_channel_sync_name">Background Sync Updates</string>
+    <string name="notif_channel_sync_desc">Silent status updates when offline reports finish syncing.</string>
+    <string name="notif_permission_title">Enable Campus Alerts</string>
+    <string name="notif_permission_subtitle">Allow system notifications so you receive immediate updates when someone finds or claims an item.</string>
+    <string name="notif_permission_grant">Allow Alerts</string>
+    <string name="notif_permission_granted">System notifications are enabled</string>
+    <string name="notif_permission_denied">Notification permission denied. You can still view alerts in this feed.</string>
+    <string name="notif_send_test">Send Test Alert</string>
+    <string name="notif_mark_all_read">Mark All Read</string>
+    <string name="notif_clear_all">Clear All</string>
+    <string name="notif_empty_title">No Notifications Yet</string>
+    <string name="notif_empty_subtitle">New campus item alerts, recovery requests, and sync updates will appear here.</string>
+    <string name="notif_new_item_title">New %1$s Report: %2$s</string>
+    <string name="notif_new_item_body">Reported near %1$s (%2$s)</string>
+    <string name="notif_recovery_title">Recovery Request for %1$s</string>
+    <string name="notif_recovery_body">%1$s sent a recovery claim message.</string>
+    <string name="notif_recovered_title">Item Marked Recovered</string>
+    <string name="notif_recovered_body">\"%1$s\" has been marked as recovered!</string>
+    <string name="notif_sync_title">Campus Sync Complete</string>
+    <string name="notif_sync_body">Synchronized %1$d pending item(s) with CampusLostFound.</string>
+    <string name="notif_test_title">CampusLostFound Test Alert</string>
+    <string name="notif_test_body">Notifications are configured and working properly.</string>
+    <string name="notif_test_sent">Test notification triggered!</string>
+
+    <!-- Phase 12: AI / ML Kit Text Recognition OCR -->
+    <string name="ocr_scan_button">Scan Text (AI OCR)</string>
+    <string name="ocr_smart_category_button">Auto-Detect Category</string>
+    <string name="ocr_scanning_progress">Analyzing image text with on-device AI…</string>
+    <string name="ocr_card_title">Extracted Text (Editable)</string>
+    <string name="ocr_extracted_hint">Recognized text will appear here for review…</string>
+    <string name="ocr_suggested_category">AI Suggested Category: %1$s</string>
+    <string name="ocr_apply_button">Apply Text &amp; Category</string>
+    <string name="ocr_pick_photo_first">Attach a photo first to scan text from labels, IDs, or books.</string>
+    <string name="ocr_no_text_found">No readable text detected in the selected photo. You can type details manually.</string>
+    <string name="ocr_unavailable_fallback">Text recognition could not analyze this image; please enter details manually.</string>
+    <string name="ocr_applied_notice">Extracted details and category suggestion applied!</string>
+    <string name="ocr_category_detected">Suggested category set to %1$s</string>
+    <string name="ocr_category_unclear">Add a few more keywords in the title or description to auto-detect a category.</string>
+
+    <!-- Phase 13: Settings, Sorting, Filtering & Camera -->
+    <string name="settings_title">App Settings</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_notifications_section">Notifications</string>
+    <string name="settings_master_notifications">Enable Campus Notifications</string>
+    <string name="settings_new_item_alerts">New Lost &amp; Found Item Alerts</string>
+    <string name="settings_recovery_alerts">Recovery &amp; Claim Status Alerts</string>
+    <string name="settings_network_section">Backend &amp; Web Portal</string>
+    <string name="settings_portal_url_label">Campus Web Portal Home URL</string>
+    <string name="settings_save_network">Save Connection Settings</string>
+    <string name="settings_network_saved">Connection settings saved</string>
+    <string name="settings_invalid_api_url">Enter a valid http:// or https:// API Base URL.</string>
+    <string name="settings_about_section">Privacy &amp; Account</string>
+    <string name="settings_privacy_policy">Privacy &amp; Data Policy</string>
+    <string name="settings_privacy_message">CampusLostFound stores your account session metadata in private SharedPreferences and item reports locally in SQLite.\n\n• Passwords are salted and hashed before local storage.\n• Photos use the zero-permission Android Photo Picker or explicit camera capture.\n• Map coordinates represent approximate campus locations only.</string>
+    <string name="filter_status_all">All Status</string>
+    <string name="filter_status_open">Open</string>
+    <string name="filter_status_recovered">Recovered</string>
+    <string name="sort_newest_first">Newest</string>
+    <string name="sort_oldest_first">Oldest</string>
+    <string name="item_photo_gallery">Gallery Photo</string>
+    <string name="item_photo_camera">Take Photo</string>
+    <string name="camera_permission_denied">Camera permission denied. You can still attach photos from the Gallery.</string>
+    <string name="camera_capture_error">Unable to launch camera right now.</string>
+</resources>

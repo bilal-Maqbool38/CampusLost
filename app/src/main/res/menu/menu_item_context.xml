@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_ctx_view"
+        android:title="@string/menu_view_details" />
+
+    <item
+        android:id="@+id/action_ctx_edit"
+        android:title="@string/menu_edit_item" />
+
+    <item
+        android:id="@+id/action_ctx_mark_recovered"
+        android:title="@string/menu_mark_recovered" />
+
+    <item
+        android:id="@+id/action_ctx_delete"
+        android:title="@string/menu_delete_item" />
+</menu>

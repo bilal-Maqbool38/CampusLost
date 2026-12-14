@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_navy">#1A357A</color>
+    <color name="brand_navy_dark">#102354</color>
+    <color name="brand_navy_container">#DCE4FF</color>
+    <color name="brand_on_navy_container">#0B1D4D</color>
+
+    <color name="brand_amber">#D97706</color>
+    <color name="brand_amber_container">#FEF3C7</color>
+    <color name="brand_on_amber_container">#78350F</color>
+
+    <color name="status_lost">#DC2626</color>
+    <color name="status_lost_bg">#FEE2E2</color>
+    <color name="status_found">#0F766E</color>
+    <color name="status_found_bg">#CCFBF1</color>
+    <color name="status_recovered">#2563EB</color>
+    <color name="status_recovered_bg">#DBEAFE</color>
+
+    <color name="app_background">#F5F7FB</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="app_surface_variant">#EEF2F8</color>
+    <color name="app_outline">#CBD5E1</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_on_brand">#FFFFFF</color>
+
+    <color name="splash_gradient_start">#102354</color>
+    <color name="splash_gradient_end">#1A357A</color>
+</resources>
